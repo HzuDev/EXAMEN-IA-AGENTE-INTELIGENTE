@@ -1,0 +1,28 @@
+# Variables de entorno y secretos (NUNCA subir .env al repositorio)
+.env
+.env.local
+
+# Python y entornos virtuales
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+
+# Herramientas de prueba y linters
+.pytest_cache/
+.ruff_cache/
+.coverage
+
+# Salidas temporales de pyperplan
+*.soln
+
+# Documentos, informes y exportaciones (solo se sube el codebase y README.md)
+*.docx
+*.pdf
+*.md
+!README.md
+fig*.png

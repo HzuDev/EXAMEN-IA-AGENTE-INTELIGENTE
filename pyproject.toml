@@ -1,0 +1,19 @@
+[project]
+name = "segip-bdi-strips"
+version = "1.0.0"
+description = "Agente inteligente BDI con planificación STRIPS/PDDL para tramitar la primera licencia categoría P en el SEGIP-SEGELIC (La Paz, Bolivia)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[dependency-groups]
+validation = ["pyperplan>=2.1"]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"

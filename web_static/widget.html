@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Widget Asesor SEGIP · Categoría P</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body class="widget-body">
+  <div class="alert alert-error hidden" id="error-banner" role="alert"></div>
+  <section class="panel chat-panel widget-panel" aria-label="Chat asesor SEGIP">
+    <div class="widget-head">
+      <div>
+        <h1 class="widget-title">Asesor Licencia P (SEGIP)</h1>
+        <span class="state-pill" id="state-pill">En curso</span>
+      </div>
+      <div class="topbar-actions">
+        <span class="badge" id="badge-deepseek">…</span>
+        <button type="button" class="btn btn-secondary btn-sm" id="btn-reset">Reiniciar</button>
+      </div>
+    </div>
+
+    <div class="chat-messages" id="chat-messages" aria-live="polite"></div>
+
+    <div class="step-actions hidden" id="step-actions">
+      <span class="step-actions-label" id="step-actions-label">Paso actual:</span>
+      <div class="step-actions-btns">
+        <button type="button" class="btn btn-ok btn-sm" id="btn-step-ok">✓ Ya lo completé</button>
+        <button type="button" class="btn btn-fail btn-sm" id="btn-step-fail">✕ Reprobé</button>
+      </div>
+    </div>
+
+    <form class="chat-composer" id="chat-form">
+      <label class="sr-only" for="chat-input">Escribe tu mensaje</label>
+      <input id="chat-input" type="text" maxlength="400" autocomplete="off" placeholder="Escribe tu mensaje..." />
+      <label class="toggle-deepseek">
+        <input type="checkbox" id="chk-use-deepseek" checked />
+        <span>DeepSeek</span>
+      </label>
+      <button type="submit" class="btn btn-primary" id="btn-send">Enviar</button>
+    </form>
+  </section>
+  <script src="/static/app.js"></script>
+</body>
+</html>
